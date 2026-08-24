@@ -99,7 +99,7 @@ export default function Contact() {
               </div>
 
               <div className="mt-3 text-[11px] font-mono text-slate-500 truncate">
-                Placeholder: <code className="text-cyan-400">{PERSONAL_INFO.socialLinks.linkedin}</code>
+                Profile URL: <code className="text-cyan-400">{PERSONAL_INFO.socialLinks.linkedin}</code>
               </div>
             </div>
 
@@ -130,7 +130,7 @@ export default function Contact() {
               </a>
 
               <div className="mt-3 text-[11px] font-mono text-slate-500 truncate">
-                Placeholder: <code className="text-purple-400">{PERSONAL_INFO.socialLinks.github}</code>
+                Profile URL: <code className="text-purple-400">{PERSONAL_INFO.socialLinks.github}</code>
               </div>
             </div>
 

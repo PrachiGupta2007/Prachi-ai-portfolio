@@ -17,10 +17,10 @@ My journey is focused on understanding how data and intelligent algorithms can b
 Currently, I am strengthening my foundation in Python, machine learning workflows, data visualization, and software development with the long-term goal of becoming a dedicated AI Engineer.`,
   ctaText: "Let's connect, learn, and build something meaningful.",
   
-  // Replace these placeholders with your actual social profile links
+  // Social profile links
   socialLinks: {
-    linkedin: "https://www.linkedin.com/in/YOUR_LINKEDIN_URL",
-    github: "https://github.com/YOUR_GITHUB_URL",
+    linkedin: "https://www.linkedin.com/in/prachi-gupta-663a533a1/",
+    github: "https://github.com/PrachiGupta2007",
   }
 };
 
@@ -109,8 +109,8 @@ export const FEATURED_PROJECT = {
   ],
   // Easy to update with real links later
   links: {
-    liveDemo: "YOUR_PROJECT_LIVE_URL", // replace with actual live demo URL or leave as placeholder
-    github: "https://github.com/YOUR_GITHUB_URL/sales-analytics-dashboard",
+    liveDemo: "https://prachigupta2007.github.io/sales-dashboard/",
+    github: "https://github.com/PrachiGupta2007/sales-dashboard",
   }
 };
 
